@@ -1,3 +1,5 @@
+![示意圖](https://www.trimt-nsa.gov.tw/Content/Uploads/StrollArea/Detail/e88150aa-87d1-4a3a-b02a-dd5a2e514745_thumb.jpg)
+
 ```
 RestaurantTourismInfo {
 ID (String): 餐飲店家代碼 ,
@@ -53,5 +55,3 @@ GeoHash (String, optional): 地理空間編碼
   }
 ]
 ```
-
-![示意圖](https://www.trimt-nsa.gov.tw/Content/Uploads/StrollArea/Detail/e88150aa-87d1-4a3a-b02a-dd5a2e514745_thumb.jpg)
