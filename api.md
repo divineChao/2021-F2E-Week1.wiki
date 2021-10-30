@@ -24,3 +24,47 @@ JSON 檔案範例
     "UpdateTime": "2021-10-30T02:10:14+08:00"
   }
 ```
+
+說明
+```
+ScenicSpotTourismInfo {
+ID (String): 景點代碼 ,
+Name (String, optional): 景點名稱 ,
+DescriptionDetail (String, optional): 景點特色詳細說明 ,
+Description (String, optional): 景點特色精簡說明 ,
+Phone (String, optional): 景點服務電話 ,
+Address (String, optional): 景點地址 ,
+ZipCode (String, optional): 郵遞區號 ,
+TravelInfo (String, optional): 交通資訊 ,
+OpenTime (String, optional): 開放時間 ,
+Picture (TourismPicture, optional): 景點照片 ,
+MapUrl (String, optional): 景點地圖/簡圖介紹網址 ,
+Position (PointType, optional): 景點位置 ,
+Class1 (String, optional): 景點分類1 ,
+Class2 (String, optional): 景點分類2 ,
+Class3 (String, optional): 景點分類3 ,
+Level (String, optional): 古蹟分級 ,
+WebsiteUrl (String, optional): 景點官方網站網址 ,
+ParkingInfo (String, optional): 停車資訊 ,
+ParkingPosition (PointType, optional): 景點主要停車場位置 ,
+TicketInfo (String, optional): 票價資訊 ,
+Remarks (String, optional): 警告及注意事項 ,
+Keyword (String, optional): 常用搜尋關鍵字 ,
+City (String, optional): 所屬縣市 ,
+SrcUpdateTime (DateTime): 觀光局檔案更新時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz) ,
+UpdateTime (DateTime): 本平台資料更新時間(ISO8601格式:yyyy-MM-ddTHH:mm:sszzz)
+}
+TourismPicture {
+PictureUrl1 (String, optional): 照片連結網址1 ,
+PictureDescription1 (String, optional): 照片說明1 ,
+PictureUrl2 (String, optional): 照片連結網址2 ,
+PictureDescription2 (String, optional): 照片說明2 ,
+PictureUrl3 (String, optional): 照片連結網址3 ,
+PictureDescription3 (String, optional): 照片說明3
+}
+PointType {
+PositionLon (number, optional): 位置經度(WGS84) ,
+PositionLat (number, optional): 位置緯度(WGS84) ,
+GeoHash (String, optional): 地理空間編碼
+}
+```
