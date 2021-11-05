@@ -6,6 +6,8 @@
 * 首頁 Home.tsx
 * 列表 List.tsx
 * 內頁 Detail.tsx
+### Css
+* src\assets\styles\index.css
 ### API解說
 * api/xxx.tsx 打api存放位置
 * 
