@@ -3,8 +3,9 @@
 * 
 
 # Page
-*
-*
+* 首頁 Home.tsx
+* 列表 List.tsx
+* 內頁 Detail.tsx
 
 # HeroIcon使用方法
 * 找圖 記得名稱
