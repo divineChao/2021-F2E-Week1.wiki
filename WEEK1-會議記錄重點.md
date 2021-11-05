@@ -1,9 +1,10 @@
 # API解說
 * api/xxx.tsx 打api存放位置
 * 
-# 進入點
+# 檔案結構
+### 進入點
 * App.tsx
-# Pages
+### Pages
 * 首頁 Home.tsx
 * 列表 List.tsx
 * 內頁 Detail.tsx
