@@ -10,7 +10,8 @@
 * src\assets\styles\index.css
 ### API解說
 * api/xxx.tsx 打api存放位置
-* 
+* 得到資料後要narrowing
+
 # 套件用法
 ### HeroIcon使用方法
 * 找圖 記得名稱
