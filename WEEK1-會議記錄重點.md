@@ -1,3 +1,23 @@
+# 提交UI
+11/7(日) 晚上要上傳圖到F2E
+
+準備3張封面圖
+寬 1200px、高 628px
+
+作品描述
+
+投稿頁面
+https://2021.thef2e.com/works/team/create
+
+#
+
+# 修正
+[Home] 補齊城市圖 / Magge 
+[List] 切版 Joeni / 篩選功能 Maggie
+[Detail] 切版撈資料與地圖 Pan
+
+[UI] 需要沒有圖片時的圖片 / Becky
+[UI] 手機版的checkbox太小 可以複選 / Becky
 
 # 檔案結構
 ### 進入點
