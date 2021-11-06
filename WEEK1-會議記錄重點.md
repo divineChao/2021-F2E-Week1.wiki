@@ -12,10 +12,10 @@ https://2021.thef2e.com/works/team/create
 #
 
 # 會議記錄: WEEK1 修正
-- [ ] [Home] 補齊城市圖
+- [ ] [Home] 補齊城市圖 / Maggie
 - [ ] [APP] Router bug修正 / Magge 
-- [ ] [List] 切版 Joeni
 - [ ] [List] 篩選功能 Maggie
+- [ ] [List] 切版 Joeni
 - [ ] [Detail] 切版撈資料與地圖 Pan
 - [ ] [UI] 需要沒有圖片時的圖片 / Becky
 - [ ] [UI] 手機版的checkbox太小 可以複選 / Becky
