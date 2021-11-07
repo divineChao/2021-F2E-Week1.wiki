@@ -21,6 +21,11 @@ https://2021.thef2e.com/works/team/create
 - [ ] [UI] 手機版的checkbox太小 可以複選 / Becky
 - [ ] [UI] 上傳UI資料到F2E / Becky
 
+11/7
+- [ ]  "內頁"的搜尋按鈕移除掉 它打字後即時搜尋      Joeni / Becky
+- [ ]  左邊篩選需要一個 [ ]全部 (就是全台灣的資料)  Joeni / Becky
+- [ ]  首頁的搜尋按鈕不變,保留
+
 # 檔案結構
 ### 進入點
 * App.tsx
